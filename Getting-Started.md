@@ -8,11 +8,11 @@ Steps for signing up for GitHub classroom:
 > NOTE: If your ID is missing for any reason, report this to the TA during the tutorial immediately who will add it to the list. After that, you can proceed.
 
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials/blob/main/figs/gettingStarted/joinClassroom.png" height="600">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/gettingStarted/joinClassroom.png" height="600">
 </kbd>
 
 4. Join team _AllStudents_
 
 <kbd>
-  <img src="https://github.com/McGill-ECSE429-Fall2021/tutorials/blob/main/figs/gettingStarted/joinTeam.jpg" height="400">
+  <img src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/gettingStarted/joinTeam.jpg" height="400">
 </kbd>

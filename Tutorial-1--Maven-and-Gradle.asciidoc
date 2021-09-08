@@ -47,12 +47,16 @@ For exact instructions, please use the URL provided at the top of this Wiki page
 However, you may find a summary of steps here.
 1. Generating a simple "Hello World" project using Maven generate archetype
    mvn archetype:generate
+image::https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Tutorial1/mvn_generate.png[MVN Generate]
 2. Compiling the project.
    mvn compile
+image::https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Tutorial1/mvn_compile.png[MVN Compile]
 3. Packaging the project.
    mvn package
+image::https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Tutorial1/mvn_package.png[MVN Package]
 4. Executing the project.
    java -cp [SNAPSHOT of the APP] [Main class]
+image::https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Tutorial1/Java_Exec.png[Execution]
 
 === Gradle
 In this tutorial we would become familiar with the theoretical basis of Gradle. Future tutorials would contain hands-on practice for the framework. Such as Maven, Gradle is also a build framework, helping developers to automate their build different tasks. Using a "build.gradle" file, a developer may add various plugins and dependency libraries to configure their build. Furthermore, through adding tasks such as compile and jar, for packaging, and also specifying the main class of the application within the build.gradle, it is possible to use gradle for executing different build stages. 

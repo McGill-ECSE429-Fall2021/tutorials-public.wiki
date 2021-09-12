@@ -43,7 +43,6 @@ You can select repositories to replicate anytime by navigating to _gerrithub.io 
 . Click on _Brows > Repositories_, then search for your repository. +
 
 . Select your project named after your repository, then set the settings below and click on _Save Changes_. +
-image:figs/gerrit-project-settings.png[Gerrit project settings]
 
 . Copy the command from the `git clone` command shown above the _Description_ text box after changing to _Clone with commit-msg hook_ and _http_. +
 [NOTE]
@@ -71,20 +70,17 @@ Optionally, if you have SSH key installed to GitHub, you can import it to Gerrit
 . Issue `git push origin HEAD:refs/for/main`. The outputs should show that a new Gerrit change is created.
 
 . Navigate to your GerritHub dashboard. Observe the changes there. +
-image:figs/gerrithub-dashboard.png[Gerrithub dashboard]
+
 [NOTE]
 GitHub does not sync Gerrit changes, since they are pushed to a gerrit-specific branch (`refs/for/<<branchname>>`).
 
 ==== Review and Manage a Change with Gerrit
 
 . Click on the change and explore the options on the web interface. +
-image:figs/gerrit-change-online.png[Gerrit change online view]
 
 . Comment on the `README.md` file within the change suggesting a sample sentence. +
-image:figs/gerrit-comment.png[Gerrit comment]
 
 . The comment will remain a draft up to the point until you submit your review. Click on the _Reply..._ button on the overview page for the change. +
-image:figs/gerrit-review.png[Gerrit review]
 
 . Implement the modifications within the README.md file on your local machine.
 +
@@ -108,12 +104,9 @@ image:figs/gerrit-review.png[Gerrit review]
 It is very important to mention that in git, amending a pushed commit is a history-rewriting operation, that is in most cases to be avoided. However, Gerrit follows these changes by amending a previous commit that holds the previous version of the change.
 
 . Observe the new patch set online. +
-image:figs/gerrit-patch-sets.png[Gerrit patch sets]
 
 . Approve and verify the change. +
-image:figs/gerrit-approve.png[Gerrit approving a change]
 
 . Submit the changes to the `main` branch. +
-image:figs/Tutorial2/gerrit-submit.png[Submit change to master]
 
 . Soon the commit becomes visible in GitHub as well. Make sure to pull afterwards to update your local branches.

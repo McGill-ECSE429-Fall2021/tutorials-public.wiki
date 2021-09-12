@@ -114,6 +114,6 @@ image:figs/gerrit-patch-sets.png[Gerrit patch sets]
 image:figs/gerrit-approve.png[Gerrit approving a change]
 
 . Submit the changes to the `main` branch. +
-image:figs/gerrit-submit.png[Submit change to master]
+image:figs/Tutorial2/gerrit-submit.png[Submit change to master]
 
 . Soon the commit becomes visible in GitHub as well. Make sure to pull afterwards to update your local branches.

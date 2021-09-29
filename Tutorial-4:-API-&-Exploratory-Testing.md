@@ -1,12 +1,12 @@
 
 In this tutorial, we'll learn a brief about the following concepts:
 
-1. API & API type
-2. Postman: Introduction and installation
-3. Demo on CRUD operation using postman
-4. Break: exercise 
-5. Exploratory Testing: Introduction & terminologies
-6. Short demo (5 minutes time-boxed) on exploratory testing
+1. API & API Types
+2. Postman: Introduction and Installation
+3. Exploring an API
+4. Break: Exercise 
+5. Exploratory Testing: Introduction & Terminologies
+6. Short Demo (5 minutes time-boxed) on Exploratory Testing
 7. Questions?
 
 # 1. Application Programming Interface

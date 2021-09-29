@@ -143,7 +143,7 @@ _**Metrics**_: There are various forms of metrics that could be used to assess t
 * Bugs: these metrics are collected around the bugs that you would usually found during the testing and concerns and other potential issues.
 
 # 6. Demo: Exploratory Testing
-
+Please explore and document your findings for the given API. Follow the demo in the tutorial.
 
 # 7. Exploratory Testing Approach: Paired Testing
 <br>

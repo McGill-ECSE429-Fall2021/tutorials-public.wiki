@@ -1,5 +1,5 @@
 * [Unit Test](./JUnit)
-    * [JUnit-Setup](./https://github.com/neeraj587/Public_Tutorials/wiki/JUnit)
+    * [JUnit-Setup](./neeraj587/Public_Tutorials/wiki/JUnit)
     * [JUnit Hands-on](./Writing-Tests)
     * [AssertJ](./AssertJ)
     * [Mockito](./Mockito)

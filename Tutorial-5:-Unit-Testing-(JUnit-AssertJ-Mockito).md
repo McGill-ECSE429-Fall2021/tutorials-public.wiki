@@ -66,7 +66,7 @@ Please make sure your test runner is set to Junit5.
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/junit_runner.png" height="300">
 </kbd>
 
-# First Test:
+# First test:
 * Write some code that we can test.
 * Add test class.
 * Write test.

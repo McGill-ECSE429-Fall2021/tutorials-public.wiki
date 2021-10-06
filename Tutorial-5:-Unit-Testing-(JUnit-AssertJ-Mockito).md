@@ -387,6 +387,7 @@ Many cases, you would want to do something before and after your tests. We can p
 <br>
 Reference for more exploration: [here](https://www.vogella.com/tutorials/JUnit/article.html#junit5).
 
+# AssertJ
 The [AssertJ](https://assertj.github.io/doc/) project provides fluent assertion statements for test code written in Java. These assert statements are typically used with Java JUnit tests. The base method for AssertJ assertions is the **assertThat** method followed by the assertion.
 
 ## Using AssertJ with Maven:

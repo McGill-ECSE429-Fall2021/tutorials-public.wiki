@@ -216,7 +216,7 @@ Assumptions are a way of setting conditions for executing a test. If we meet the
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/assume.png" height="250">
 </kbd>
 
-## 5. Test Ordered Execution:
+## 5. Test ordered execution:
 
 Create a new test class **BankAccountOrderedExecution** inside test and paste the following code:
 

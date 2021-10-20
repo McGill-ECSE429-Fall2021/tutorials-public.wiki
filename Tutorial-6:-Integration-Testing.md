@@ -1,4 +1,4 @@
-# Introduction to Spring Boot
+# 1. Introduction to Spring Boot
 
 **1. Spring Framework**
 
@@ -13,28 +13,37 @@
 * Removes boilerplate of application setup
 * Many uses
 * Cloud-native support, but also traditional
-
-**3. BDD (Behaviour Driven Development):**
-This to the table a human-friendly style of writing test scenarios by structuring the test into three parts. 
-<br>
-<br>
-<kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/given-when-then.png" height="400">
-</kbd>
-
-This gives more clarity to our test as we are following natural language that is easy to read.
-
 <br>
 
 [Reference](https://spring.io/guides/gs/spring-boot/) to explore more on this topic. 
 
+# 2. Integration Testing
+
+The meaning of Integration testing is quite straightforward- Integrate/combine the unit tested module one by one and test the behaviour as a combined unit. The main function or goal of this testing is to test the interfaces between the units/modules.
+
+
+### Testing Approaches:
+
+**1. Bottom Up:** 
+
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/BottomUp.png" height="300">
+</kbd>
+
+**2. Top Down:**
+
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Top down.png" height="300">
+</kbd>
+
 # Integration Testing Against a Real Database
+
 <kbd>
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Testing aginst Real db.png" height="350">
 </kbd>
 
 
-# IntegrationTesting Against Services with Caching Support
+# 3. Integration Testing Against Services with Caching Support
 
 <kbd>
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/TestingServices.png" height="370">
@@ -50,17 +59,17 @@ This gives more clarity to our test as we are following natural language that is
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/TestingCache.png" height="400">
 </kbd>
 
-# IntegrationTesting Against a Web Controller 
+# 4. IntegrationTesting Against a Web Controller 
 <kbd>
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/TestingWebController.png" height="350">
 </kbd>
 
-# Integration Testing For a Client App
+# 5. Integration Testing For a Client App
 <kbd>
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/TestingWebClient.png" height="350">
 </kbd>
 
-# Demo (Writing Integration Tests for Rest Service)
+# 6. Demo (Writing Integration Tests for Rest Service)
 
 <kbd>
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/directory.png" height="400">
@@ -131,7 +140,7 @@ When we are writing an integration test for a rest service, we would want to lau
 
 * <kbd>@SpringBootTest(classes = StudentServicesApplication.class, webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)</kbd> : Launch the entire Spring Boot Application on a Random Port
 * <kbd>@LocalServerPort private int port;</kbd>: Autowire the random port into the variable so that we can use it to create the url.
-* <kbd>createURLWithPort(String uri)<kbd>: Utility method to create the url given an uri. It appends the port.
+* <kbd>createURLWithPort(String URL)<kbd>: Utility method to create the url given an uri. It appends the port.
 * <kbd>HttpEntity<String> entity = new HttpEntity<String>(null, headers);<kbd>: We use entity so that we have the flexibility of adding in request headers in future.
 * <kbd>restTemplate.exchange(createURLWithPort("/students/Student1/courses/Course1"),HttpMethod.GET, entity, String.class)</kbd>: Fire a GET request to the specify uri and get the response as a String.
 * <kbd>JSONAssert.assertEquals(expected, response.getBody(), false)</kbd>: Assert that the response contains expected fields.

@@ -4,3 +4,7 @@
     * [AssertJ](https://github.com/neeraj587/Public_Tutorials/wiki/AssertJ)
     * [Mockito](https://github.com/neeraj587/Public_Tutorials/wiki/Mockito)
 
+* [Tutorial 6: Integration Testing](https://github.com/neeraj587/Public_Tutorials/wiki/Integration-Testing)
+    * [Docker](https://github.com/neeraj587/Public_Tutorials/wiki/Docker)
+    * [Code Coverage](https://github.com/neeraj587/Public_Tutorials/wiki/Code-Coverage)
+    * [Integration Testing](https://github.com/neeraj587/Public_Tutorials/wiki/Integration-Testing)

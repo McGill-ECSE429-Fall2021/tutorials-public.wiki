@@ -64,6 +64,13 @@ The meaning of Integration testing is quite straightforward- Integrate/combine t
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/TestingWebController.png" height="350">
 </kbd>
 
+**e.g: Steps for rest controller:**
+* URL Mapping 
+* Deserialize Input 
+* Validate Input 
+* Bussiness Logic
+* Serialize Onput 
+* Translate Exceptions
 # 5. Integration Testing For a Client App
 <kbd>
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/TestingWebClient.png" height="350">
@@ -93,7 +100,7 @@ _**image for spring analyzer**_
 As shown in the image above, the following steps have to be done
 <br>
 * Launch Spring Initializr and choose the following:
-  * Choose com.in28minutes.springboot as Group
+  * Choose com.ECSE429.springboot as Group
   * Choose student services as Artifact
   * Choose the following dependencies
     * Web
@@ -117,9 +124,9 @@ A student can take multiple courses. A course has an id, name, description and a
 
 Refer to these files at the bottom of the article for exact implementation of the Service <kbd>StudentService</kbd> and the model classes <kbd> Course </kbd> and <kbd>Student</kbd>.
 <br>
-* src/main/java/com/in28minutes/springboot/model/Course.java
-* src/main/java/com/in28minutes/springboot/model/Student.java
-* src/main/java/com/in28minutes/springboot/service/StudentService.java
+* src/main/java/com/ECSE429/springboot/model/Course.java
+* src/main/java/com/ECSE429/springboot/model/Student.java
+* src/main/java/com/ECSE429/springboot/service/StudentService.java
 
 [github](https://github.com/neeraj587/Integration-Test-ECSE-429) for the source code.
 

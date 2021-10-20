@@ -24,7 +24,6 @@ Docker Image Commands:
 A Container is a running Docker image. So in this section on containers, let's create our own Docker file that we'll run in a container. Let's use the Ubuntu image from the previous demo, and let's add Python on top.
 
 Follow on-screen demo for the following commands: 
-* docker container build first .
 * docker container run first .
 * docker container run -it first .
 * docker container ls

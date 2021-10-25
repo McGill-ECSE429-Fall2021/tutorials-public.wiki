@@ -8,3 +8,9 @@
     * [Docker](https://github.com/neeraj587/Public_Tutorials/wiki/Docker)
     * [Code Coverage](https://github.com/neeraj587/Public_Tutorials/wiki/Code-Coverage)
     * [Integration Testing](https://github.com/neeraj587/Public_Tutorials/wiki/Integration-Testing)
+
+
+* [Tutorial 7: Acceptance Testing](https://github.com/neeraj587/Public_Tutorials/wiki/Integration-Testing)
+    * [Cucumber](https://github.com/neeraj587/Public_Tutorials/wiki/Docker)
+    * [Selenium - Web Automation](https://github.com/neeraj587/Public_Tutorials/wiki/Code-Coverage)
+

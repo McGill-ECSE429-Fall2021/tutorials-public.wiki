@@ -12,5 +12,5 @@
 
 * [Tutorial 7: Acceptance Testing](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/wiki/Tutorial-7:-Acceptance-Testing)
     * [Cucumber](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/wiki/Tutorial-7:-Acceptance-Testing)
-    * [Selenium - Web Automation](https://github.com/neeraj587/Public_Tutorials/wiki/Code-Coverage)
+    * [Selenium - Web Automation](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/wiki/Tutorial-7:-Selenium--Web-Automation)
 

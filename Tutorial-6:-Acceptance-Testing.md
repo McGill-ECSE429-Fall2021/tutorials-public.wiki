@@ -291,7 +291,7 @@ We are not going to run all your test cases from Eclipse. We are going to be run
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/test_cmd.png" height="300">
 </kbd>
 
-# 6. Tag, Background, and Hooks
+# 7. Tag, Background, and Hooks
 
 A tag is just a value attached to a Cucumber construct. Attaching a tag, helps you organize your Cucumber constructs because you can filter a feature or scenario based on tag value or values.
 <br>

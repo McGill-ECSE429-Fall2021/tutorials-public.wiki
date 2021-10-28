@@ -128,7 +128,7 @@ Refer to these files at the bottom of the article for exact implementation of th
 * src/main/java/com/ECSE429/springboot/model/Student.java
 * src/main/java/com/ECSE429/springboot/service/StudentService.java
 
-[github](https://github.com/neeraj587/Integration-Test-ECSE-429) for the source code.
+[github](https://github.com/neeraj587/Integration-Test) for the source code.
 
 ### 3. Adding a Couple of GET Rest Services
 
@@ -139,7 +139,7 @@ The Rest Service <kbd>StudentController</kbd> exposes a couple of get services.
 * <kbd>@GetMapping("/students/{studentId}/courses/{courseId}")</kbd>: Exposing a Get Service for retrieving specific course of a student.
 * <kbd>@PathVariable String studentId </kbd>: Value of studentId from the uri will be mapped to this parameter.
 
-[github](https://github.com/neeraj587/Integration-Test-ECSE-429) for the source code.
+[github](https://github.com/neeraj587/Integration-Test) for the source code.
 
 ### 4. Integration Testing the Get Rest Service
 
@@ -152,6 +152,6 @@ When we are writing an integration test for a rest service, we would want to lau
 * <kbd>restTemplate.exchange(createURLWithPort("/students/Student1/courses/Course1"),HttpMethod.GET, entity, String.class)</kbd>: Fire a GET request to the specify uri and get the response as a String.
 * <kbd>JSONAssert.assertEquals(expected, response.getBody(), false)</kbd>: Assert that the response contains expected fields.
 
-[github](https://github.com/neeraj587/Integration-Test-ECSE-429) for the source code.
+[github](https://github.com/neeraj587/Integration-Test) for the source code.
 <br>
 Now run and test the service.

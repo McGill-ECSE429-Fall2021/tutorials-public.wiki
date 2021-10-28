@@ -5,7 +5,7 @@
     * [Mockito](https://github.com/neeraj587/Public_Tutorials/wiki/Mockito)
 
 * [Tutorial 6: Integration Testing](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/wiki/Tutorial-6:-Integration-Testing)
-    * [Docker](https://github.com/neeraj587/Public_Tutorials/wiki/Docker)
+    * [Docker](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/wiki/Tutorial-6:-Docker)
     * [Code Coverage](https://github.com/neeraj587/Public_Tutorials/wiki/Code-Coverage)
     * [Integration Testing](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/wiki/Tutorial-6:-Integration-Testing)
 

@@ -1,1 +1,1 @@
-To be released on Wednesday.
+To be released on Thursday.

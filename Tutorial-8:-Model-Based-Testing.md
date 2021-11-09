@@ -52,7 +52,8 @@ java -jar graphwalker-studio-4.3.1.jar
     * select the start element.
     * open the _side bar_ by clicking on the TODO button.
     * toggle the _Start element_ switch.
-    
+
+__NOTE:__ You may rename your model to something more relevant, like _CarDoorModel_.
 A picture of a sample solution for the System Specification described above is located [here]() TODO.
 
 ### 3. Test your statechart. 

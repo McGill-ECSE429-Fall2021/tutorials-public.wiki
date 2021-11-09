@@ -1,8 +1,7 @@
-In Progress: This should be finalized by November 10.
-
 # Introduction
 
 ### What is Model-based Testing?
+Model-based testing is a _grey-box testing approach_ that provides coverage _based on a model_ (a limited-knowledge representation) of the system-under-test. In this course (and for the purpose of this tutorial), we will use _a state model (statechart)_ of the system-under-test for model-based testing purposes.
 
 ### What is GraphWalker?
 [GraphWalker](https://graphwalker.github.io/) is an open-source model-based testing tool. Users would use GraphWalker:

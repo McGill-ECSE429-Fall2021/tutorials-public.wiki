@@ -73,7 +73,7 @@ TODO Save button image
 
 To start your implementation, you should clone the template graphWalker project located [here]()TODO. This repository contains two directories. The the `carDoor/` folder contains the java implementation of the system specified in the previous section. The `graphwalker/` folder contains a template repository where we will integrate the GraphWalker implementations.
 
-You may also start a new GraphWalker Maven project from scratch by running the command below. This would generate a project with similar content, but it will not contain the implementation of the 
+Optionally, you may start a new GraphWalker Maven project from scratch (instead of using the template provided in the `graphwalker/` directory) by running the command below.
 ```
 mvn archetype:generate -B \
 -DarchetypeGroupId=org.graphwalker \
@@ -82,10 +82,9 @@ mvn archetype:generate -B \
 -DarchetypeVersion=LATEST
 ```
 
-### clone the template repo (source code for sut, json placeholder, empty interface impl)
-#### insert mvn archetype command
+### 2. Add the generated `.json` file.
 
-### Add `.json` file to correct location
+As a first step, you should 
 
 ### mvn generate sources
 #### try to run graphwalker:test. Will fail cuz interface not implmented

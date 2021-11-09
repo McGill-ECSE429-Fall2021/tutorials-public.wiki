@@ -1,3 +1,5 @@
+WIP
+
 # Introduction
 
 ### What is Model-based Testing?
@@ -19,6 +21,34 @@ In this tutorial, we are given a system specification written in natural languag
 
 # Using GraphWalker Studio
 
+### System Specification
+
+### Install GraphWalker Studio
+
+### Create model in GraphWalker Studio 
+#### link to "how to use Studio"
+
+### Export `.json` file
+
 # Integration GraphWalker into Maven
 
+### clone the template repo (source code for sut, json placeholder, empty interface impl)
+#### insert mvn archetype command
+
+### Add `.json` file to correct location
+
+### mvn generate sources
+#### try to run graphwalker:test. Will fail cuz interface not implmented
+
+### implement interface by refering to source code
+#### assertion at vertex
+#### operation at edge
+
 # Running test using GraphWalker
+
+### graphwalker:test
+
+### create a Runner for programatic calling and flexibility
+#### mvn exec as main method
+
+# Verbally discuss failure case, fault model

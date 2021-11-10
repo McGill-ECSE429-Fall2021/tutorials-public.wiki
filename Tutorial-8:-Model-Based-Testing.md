@@ -142,17 +142,126 @@ public interface CarDoorModel {
 
 ### 4. Create an implementing class for the generated interface
 
-Now that you have generated the Java interface, you must create an implementing class which will act as a mapping between GraphWalker and the 
+Now that you have generated the Java interface, you must create an implementing class to be able to run GraphWalker tests.
+This implementing class will act as a mapping between GraphWalker and the SUT implementation provided in the `com.company.carDoor` directory.
 
-### implement interface by refering to source code
-#### assertion at vertex
-#### operation at edge
+A partially written implementing class is provided in the `com.company.graphwalker/src/main/java/com/company/CarDoortest.java` file. You must complete the file by adding the missing implementations for the abstract methods included in the generated Java interface. You may also need to modify some of the class and method names provided in the partial file such that they correspond to the naming you have used in your GraphWalker Studio model.
 
-# Running test using GraphWalker
+When writing the implementing class, it is important to keep in mind the semantics of edges and vertices:
+* Edges represent _operations_ performed on the system. Therefore, an edge definition should contain a function call to the corresponding SUT function.
+* Vertices represent _states_ of the statechart. When the traversal reaches a vertex, we should make assertions to check whether the SUT is behaving as explained in the specification.
 
-### graphwalker:test
+With that having been said, the final implementation of the generated Java interface should look like the code snippet bellow. Note that each edge method (with a name that starts with "e_") contains a single function call, while each vertex method (with a name that starts with "v_") contains an assertion that checks the current state. __Important:__ A vertex method may also contain other assertions that pertain to other information about the SUT, if such information is provided in the System Specification.
 
-### create a Runner for programatic calling and flexibility
-#### mvn exec as main method
+```
+package com.company;
 
-# Verbally discuss failure case, fault model
+import org.graphwalker.core.machine.ExecutionContext;
+import org.graphwalker.java.annotation.GraphWalker;
+import org.junit.Assert;
+
+@GraphWalker(value = "random(edge_coverage(100))", start = "v_Closed" )
+public class CarDoorTest extends ExecutionContext implements CarDoorModel {
+
+    private final CarDoor door = new CarDoor();
+    
+    @Override
+    public void e_unlock(){
+        System.out.println("e_unlock");
+        door.unlockDoor();
+    }
+
+    @Override
+    public void e_lock(){
+        System.out.println("e_unlock");
+        door.lockDoor();
+    }
+
+    @Override
+    public void e_close(){
+        System.out.println("e_unlock");
+        door.closeDoor();
+    }
+
+    @Override
+    public void e_open(){
+        System.out.println("e_unlock");
+        door.openDoor();
+    }
+
+    @Override
+    public void v_Closed(){
+        Assert.assertTrue(door.getStatus() == CarDoorStatus.CLOSED);
+        System.out.println("v_Closed");
+    }
+
+    @Override
+    public void v_Opened(){
+        Assert.assertTrue(door.getStatus() == CarDoorStatus.OPENED);
+        System.out.println("v_Opened");
+    }
+
+    @Override
+    public void v_Locked(){
+        Assert.assertTrue(door.getStatus() == CarDoorStatus.LOCKED);
+        System.out.println("v_Locked");
+    }
+}
+```
+
+# Running tests using GraphWalker
+
+### 1. Run GraphWalker directly
+
+After creating the implementing class for the generated Java interface, the simplest way to run GraphWalker tests is to do so directly through Maven. This can be done by running the following command while in the `com.company.carDoor` directory:
+
+```
+mvn graphwalker:test
+```
+
+This will ask GraphWalker to traverse your statechart according to a _generator_ strategy until the _stop condition_ is reached. These parameters, as well as the start vertex, are defined in the `@GraphWalker(value = "random(edge_coverage(100))", start = "v_Closed" )` annotation included in the class you implemented earlier.
+
+For this specific example, GraphWalker will use _random edge selection_ as a generator strategy for statechart traversal, and will end the traversal once it reaches _100% edge coverage_. An extensive list of _generators_ and _stop conditions_ is provided in the [GraphWalker Documentation](https://github.com/GraphWalker/graphwalker-project/wiki/Generators-and-stop-conditions).
+
+#### Outputs:
+
+Running the above command will output two things:
+1. A trace of the statechart traversal, in the following format:
+```
+e_unlock
+02:58:43.679 [main] DEBUG org.graphwalker.core.machine.SimpleMachine - Context: com.company.CarDoorTest@725a790e
+02:58:43.679 [main] DEBUG org.graphwalker.core.machine.ExecutionContext - Execute method: 'v_Closed' in model: 'CarDoorModel'
+v_Closed
+02:58:43.681 [main] DEBUG org.graphwalker.core.machine.SimpleMachine - Context: com.company.CarDoorTest@725a790e
+02:58:43.681 [main] DEBUG org.graphwalker.core.machine.ExecutionContext - Execute method: 'e_open' in model: 'CarDoorModel'
+e_unlock
+02:58:43.682 [main] DEBUG org.graphwalker.core.machine.SimpleMachine - Context: com.company.CarDoorTest@725a790e
+02:58:43.683 [main] DEBUG org.graphwalker.core.machine.ExecutionContext - Execute method: 'v_Opened' in model: 'CarDoorModel'
+v_Opened
+02:58:43.684 [main] DEBUG org.graphwalker.core.machine.SimpleMachine - Context: com.company.CarDoorTest@725a790e
+02:58:43.684 [main] DEBUG org.graphwalker.core.machine.ExecutionContext - Execute method: 'e_close' in model: 'CarDoorModel'
+e_unlock
+02:58:43.686 [main] DEBUG org.graphwalker.core.machine.SimpleMachine - Context: com.company.CarDoorTest@725a790e
+02:58:43.686 [main] DEBUG org.graphwalker.core.machine.ExecutionContext - Execute method: 'v_Closed' in model: 'CarDoorModel'
+```
+2. Some statistics of the graphWalker run:
+```
+Result :
+{
+  "totalFailedNumberOfModels": 0,
+  "totalNotExecutedNumberOfModels": 0,
+  "totalNumberOfUnvisitedVertices": 0,
+  "verticesNotVisited": [],
+  ...
+}
+```
+### 2. Running GraphWalker programatically from a main method
+
+Another way to run GraphWalker is through a main method. Such a method is already provided in the `com.company.graphwalker/src/main/java/com/company/Runner.java` file. To run GraphWalker though a main method, you can run the following command while in the `com.company.carDoor` directory:
+
+```
+mvn compile exec:java -Dexec.mainClass="com.company.Runner"
+```
+
+From the perspective of GraphWalker, both approaches indicated above do the same thing. However, the programatic approach allows for more customizeability and control in what exactly you want to run and what kind of data you want to output. For example, if you want to run Graphwalker on multiple different statecharts, you can simply add the corresponding classes to the `TestExecutor` object located in the `Runner.java` file.
+

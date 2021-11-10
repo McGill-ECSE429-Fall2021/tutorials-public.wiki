@@ -52,9 +52,8 @@ java -jar graphwalker-studio-4.3.1.jar
     * toggle the _Start element_ switch.
 
 __NOTE:__ You may rename your model to something more relevant, like _CarDoorModel_.
-A picture of a sample solution for the System Specification described above is shown below:
 
-![](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Tutorial8/solution-model.png)
+__SAMPLE SOLUTION:__ A picture of a sample solution for the System Specification described above is located [here](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Tutorial8/solution-model.png).
 
 ### 3. Test your statechart. 
 

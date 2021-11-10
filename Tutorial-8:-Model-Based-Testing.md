@@ -28,7 +28,7 @@ This section contains instructions on how to use GraphWalker Studio to create a 
 
 ### 1. Install GraphWalker Studio
 
-1. Download the `graphwalker-studio-4.3.1.jar` file located on the [GraphWalker GitHub page](https://github.com/GraphWalker/graphwalker-project/releases/tag/4.3.1)
+1. Download the `graphwalker-studio-4.3.1.jar` file located on the [GraphWalker GitHub page](https://github.com/GraphWalker/graphwalker-project/releases/tag/4.3.1).
 2. Run the `.jar` file using the following command:
 ```
 java -jar graphwalker-studio-4.3.1.jar
@@ -37,7 +37,7 @@ java -jar graphwalker-studio-4.3.1.jar
 
 ### 2. Create a model for the SUT in GraphWalker Studio
 
-1. __Creating an empty model__: Click on the _+ button_ at the top left to create an empty model. This opens the __editor view__.
+1. __Creating an empty model__: Click on the ![](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Tutorial8/plus.png) button at the top left to create an empty model. This opens the __editor view__.
 2. __Creating a vertex__: In the _editor view_ area, while holding the keyboard key _v_, click the left mouse button.
 3. __Creating an edge__: In the _editor view_ area, while holding the keyboard key _e_,
     * click and hold the left mouse button on the source vertex.

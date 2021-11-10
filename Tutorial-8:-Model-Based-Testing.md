@@ -58,26 +58,22 @@ A picture of a sample solution for the System Specification described above is s
 
 ### 3. Test your statechart. 
 
-To do so, click on the _play_ button located at the left side of your window. This will start an animation that shows that GraphWalker is traversing your statechart.
-
-![](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Tutorial8/play.png)
+To do so, click on the ![](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/34638c4ea7d6a5efc9dcf0565a94bdd899cd68e7/figs/Tutorial8/play.png) _play_ button located at the left side of your window. This will start an animation that shows that GraphWalker is traversing your statechart.
 
 ### 4. Export a `.json` file for your statechart. 
 
-Once your statechart is completed, you should export a corresonding `.json` file by clicking on the _save_ icon at the left of your window.
-
-![](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Tutorial8/save.png)
+Once your statechart is completed, you should export a corresonding `.json` file by clicking on the ![](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/34638c4ea7d6a5efc9dcf0565a94bdd899cd68e7/figs/Tutorial8/save.png) _save_ icon at the left of your window.
 
 # Integrating GraphWalker into your Maven Project
 
 ### 1. Clone the template GraphWalker project
 
-To start your implementation, you should clone the template graphWalker project located [here](https://github.com/McGill-ECSE429-Fall2021/carDoor-graphwalker-template). This repository contains two directories. The the `com.company.carDoor/` folder contains the java implementation of the system specified in the previous section. The `com.company.graphwalker/` folder contains a template repository where we will integrate the GraphWalker implementations.
+To start your implementation, you should clone the template graphWalker project located [here](https://github.com/McGill-ECSE429-Fall2021/carDoor-graphwalker-template). This repository contains two directories. The `com.company.carDoor/` folder contains the java implementation of the system specified in the previous section. The `com.company.graphwalker/` folder contains a template repository where we will integrate the GraphWalker implementations.
 
 After cloning the repository, run the following commands to ensure that all the dependencies are installed properly:
 
 ```
-cd carDoor-graphwalker-template <br>
+cd carDoor-graphwalker-template
 mvn install
 ```
 
@@ -264,3 +260,6 @@ mvn compile exec:java -Dexec.mainClass="com.company.Runner"
 
 From the perspective of GraphWalker, both approaches indicated above do the same thing. However, the programatic approach allows for more customizeability and control in what exactly you want to run and what kind of data you want to output. For example, if you want to run Graphwalker on multiple different statecharts, you can simply add the corresponding classes to the `TestExecutor` object located in the `Runner.java` file.
 
+# Sample Solution
+
+A fully implemented sample solution for this tutorial is located [here](https://github.com/McGill-ECSE429-Fall2021/carDoor-graphwalker-template/tree/sample-solution).

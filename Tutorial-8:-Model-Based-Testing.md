@@ -1,5 +1,3 @@
-WIP
-
 # Introduction
 
 ### What is Model-based Testing?
@@ -46,28 +44,29 @@ java -jar graphwalker-studio-4.3.1.jar
     * drag the mouse cursor to the target vertex and release the left mouse button
 4. __Adjusting the element names__: In the _editor view_ area,
     * select the element you wish to rename.
-    * open the _side bar_ by clicking on the TODO button.
+    * open the _side bar_ by clicking on the ![](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Tutorial8/options.png) button.
     * rename the element.
 5. __Selecting the start element__: In the _editor view_ area,
     * select the start element.
-    * open the _side bar_ by clicking on the TODO button.
+    * open the _side bar_ by clicking on the ![](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Tutorial8/options.png) button.
     * toggle the _Start element_ switch.
 
 __NOTE:__ You may rename your model to something more relevant, like _CarDoorModel_.
 A picture of a sample solution for the System Specification described above is shown below:
-TODO.
+
+![](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Tutorial8/solution-model.png)
 
 ### 3. Test your statechart. 
 
 To do so, click on the _play_ button located at the left side of your window. This will start an animation that shows that GraphWalker is traversing your statechart.
 
-TODO Play button image
+![](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Tutorial8/play.png)
 
 ### 4. Export a `.json` file for your statechart. 
 
 Once your statechart is completed, you should export a corresonding `.json` file by clicking on the _save_ icon at the left of your window.
 
-TODO Save button image
+![](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Tutorial8/save.png)
 
 # Integrating GraphWalker into your Maven Project
 

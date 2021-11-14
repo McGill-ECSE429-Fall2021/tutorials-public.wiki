@@ -1,1 +1,0 @@
-To be released on Thursday.

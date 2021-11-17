@@ -15,5 +15,31 @@ You may find extensive documentation for UPPAAL [here](https://docs.uppaal.org/)
 
 ### Traffic Lights Example
 
-**DISCLAIMER: The example that I am proposiung below does not adequately represent real Traffic Lights. This is done on purpose in order to not give too many hints related to the assignment**
+**DISCLAIMER**: The example that I am proposiung below does not adequately represent real Traffic Lights. This is done on purpose in order to not give too many hints related to the assignment.
+
+Here are two code snippets that describe the behavior of two traffic lights for an intersection.
+
+```
+// Traffic Light 1
+
+// Initially, the RED light is on
+request_1 := 1;
+while(request_2 != 0);
+// GREEN light is on
+// YELLOW light is on
+request_1 := 0;
+// return to RED light
+```
+
+```
+// Traffic Light 2
+
+// Initially, the RED light is on
+request_2 := 1;
+while(request_1 != 0);
+// GREEN light is on
+// YELLOW light is on
+request_2 := 0;
+// return to RED light
+```
 

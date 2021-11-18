@@ -4,11 +4,19 @@ WIP
 
 # Getting Started with UPPAAL
 
-### Download UPPAAL
+### 0. Download UPPAAL
 
-Download the UPPAAL executeable and jar from [here](https://uppaal.org/downloads/).
+1. Download the UPPAAL executable and jar from [here](https://uppaal.org/downloads/). You will need to fill in some personal information (Name, Job title, University, E-mail). You must also accept the license agreement and the privacy policy.
+2. Unzip the downloaded file.
+3. You may run the program by running the executeable or through the `.jar` file.
 
 You may find extensive documentation for UPPAAL [here](https://docs.uppaal.org/).
+
+### 1. Simple Example
+
+As a first step in our tutorial, we will go through a very simple UPPAAL example to better understand the things that UPPAAL is capable of doing.
+I have included some pictures in this wiki entry, however, if you would like further visual details, you may watch the related tutorial session recording (November 16th).
+
 
 ### Queries Reference
 

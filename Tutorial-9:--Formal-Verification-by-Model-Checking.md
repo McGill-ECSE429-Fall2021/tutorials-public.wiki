@@ -4,7 +4,7 @@ WIP
 
 # Getting Started with UPPAAL
 
-## Download UPPAAL
+### Download UPPAAL
 
 Download the UPPAAL executeable and jar from [here](https://uppaal.org/downloads/).
 

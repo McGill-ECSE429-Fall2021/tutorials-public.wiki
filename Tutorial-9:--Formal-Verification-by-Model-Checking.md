@@ -49,7 +49,7 @@ __NOTE:__ In the current example, the simulation possibilities are very limited.
 
 For our simple example, we want to check whether the following property holds for our automaton:
 ```
-It is possible to reach the location _end_ in our automaton
+It is possible to reach the location end in our automaton
 ```
 
 1. Open the __Verifier__ tab.
@@ -57,7 +57,9 @@ It is possible to reach the location _end_ in our automaton
 3. Write the formalizatin in the _Query_ box.
 4. You may add a comment containing the english language explanation of your query to make it easier to keep track of.
 5. Check whether the query holds for our automaton by clicking on the __Check__ button. You should receive an output like this:
-![](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/tutorial9/simpleOuput.png)
+
+![](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/tutorial9/simpleOutput.png)
+
 6. You may look at the trace that lead to the SAT/UNSAT conclusion by clicking on the __Get Trace__ button. This loads the trace into the __Simulator__ tab, where you can replay it, visualise it and analyse it. Once again, for this specific example, the trace is very simple (just a single transition).
 
 ### Query Syntax Reference
@@ -117,7 +119,7 @@ Here is what the final template automaton should look like. For step-by-step ins
 ![](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/tutorial9/trafficModel.png)
 
 Additional details concerning locations:
-* As you can see, the automaton contains 4 locations. Note that the RED LIGHT setting of the traffic light corresponds to two locations in the automaton (_Red_idle_, _Red_requested). This is because in the above code snippets, there are two different actions that need to be performed subsequently before moving to the GREEN LIGHT setting.
+* As you can see, the automaton contains 4 locations. Note that the RED LIGHT setting of the traffic light corresponds to two locations in the automaton (_Red_idle_, _Red_requested_). This is because in the above code snippets, there are two different actions that need to be performed subsequently before moving to the GREEN LIGHT setting.
 * The other two locations (_Green_ and _Yellow_) are seperated by a transition that does not have a label. This is because there is no line of code to be executed between these two locations.
 
 Additional details concerning transitions:
@@ -157,17 +159,17 @@ Once you have completed your automaton and your system setup, you should move to
 
 ![](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/tutorial9/trafficSimulation.png)
 
-Notice the name of each instance indicated at the top left of the model. this will be important for the queries in the following step.
+Notice the name of each instance indicated at the top left of the model. This will be important for the queries in the following step.
 
 At this stage, I propose you start playing around with the simulation environment and observing the various traces and enabled transitions. You will soon find out that this transition system is susceptible to deadlock. This is expected, because our system is not designed well. Figuring out how to improve the system design will be left as an exercise to the reader.
 
 ### Check if a certain property holds for our automaton
 
-Our initial objective when designing our system that would not encounter any dangerous situations. Let's check if this is true for our automatons.
+Our initial objective was to design a system that would not encounter any dangerous situations. Let's check if this is true for our automatons.
 
-A dangerous situation in our case study is a sitation where both traffic lights are green. Therefore we need to make sure that `the system never encounters a state where both traffic lights are green`.
+A dangerous situation in our case study is a situation where both traffic lights are Green. Therefore we need to make sure that `the system never encounters a state where both traffic lights are green`.
 
-The above property is formalized as follows: `A[] not (TL1.Green and TL2.Green)`. In the _Verifier__ tab, we can check if this property holds for our automatons. As expected, _this property does hold_.
+The above property is formalized as follows: `A[] not (TL1.Green and TL2.Green)`. In the __Verifier__ tab, we can check if this property holds for our automatons. As expected, _this property does hold_.
 
 
 

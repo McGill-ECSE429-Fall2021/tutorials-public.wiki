@@ -1,7 +1,5 @@
 WIP
 
-# Introduction
-
 # Getting Started with UPPAAL
 
 ### Download UPPAAL
@@ -17,12 +15,12 @@ You may find extensive documentation for UPPAAL [here](https://docs.uppaal.org/)
 As a first step in our tutorial, we will go through a very simple UPPAAL example to better understand the things that UPPAAL is capable of doing.
 I have included some pictures in this wiki entry, however, if you would like further visual details, as well as some additional content and explanations, you may watch the related tutorial session recording (November 16th).
 
-#### Creating the transition system
+#### Creating the automaton
 
 1. Start by running UPPAAL. Make sure that you are on the __Editor__ tab.
-2. Create a very simple transition system with 2 locations and one transition going from the initial location to the other location.
+2. Create a very simple automaton with 2 locations and one transition going from the initial location to the other location.
 3. You may rename the initial state to _start_ and the final state to _end_.
-4. The transition system should look like this:
+4. The automaton should look like this:
 TODO
 
 #### Using the Simulator
@@ -68,31 +66,64 @@ Here are some explanations for the common temporal logic operators in the query 
 
 # Traffic Lights Example
 
-**DISCLAIMER**: The example that I am proposiung below does not adequately represent real Traffic Lights. This is done on purpose in order to not give too many hints related to the assignment.
+We will now discuss a more complex case study which corresponds to a traffic lights automaton. Despite this example being more complex, the basic steps that we need to take are the same as explained above, namely (1) Create an automaton, (2) Optionally play around with the simulation, and (3) Verify properties on the automaton.
 
-Here are two code snippets that describe the behavior of two traffic lights for an intersection.
+**DISCLAIMER**: The example that I am propsiung below does not adequately represent real Traffic Lights. Additionally, it has some issues that will be addressed later on. This is done on purpose in order to not give too many hints related to the assignment.
 
-```
-// Traffic Light 1
+### Creating an automaton
 
-// Initially, the RED light is on
-request_1 := 1;
-while(request_2 != 0);
-// GREEN light is on
-// YELLOW light is on
-request_1 := 0;
-// return to RED light
-```
+We are going to create automatons for traffic lights at an intersection according to the below code snippets.
+
+In this specific intersection, we will try to create the automatons such that both traffic lights cannot be Green at the same time. However, as mentioned in the disclaimer, we will only provide a partial solution for this.
+
+In order to prevent the dangerous case mentioned above, we have set up the code snippets below in such a way that each traffic light will request permission to become green, and will only do so if the other traffic light has not already requested permission.
 
 ```
-// Traffic Light 2
-
-// Initially, the RED light is on
-request_2 := 1;
-while(request_1 != 0);
-// GREEN light is on
-// YELLOW light is on
-request_2 := 0;
-// return to RED light
+1  // Traffic Light 1
+2  
+3  // Initially, the RED light is on
+4  request_1 := 1;
+5  while(request_2 != 0);
+6  // GREEN light is on
+7  // YELLOW light is on
+8  request_1 := 0;
+9  // return to RED light
 ```
+
+```
+1  // Traffic Light 2
+2
+3  // Initially, the RED light is on
+4  request_2 := 1;
+5  while(request_1 != 0);
+6  // GREEN light is on
+7  // YELLOW light is on
+8  request_2 := 0;
+9  // return to RED light
+```
+
+__NOTE:__ As you may notice, both code snippets are symmetric. Therefore, instead of creating two separate automatons, we will create a single _template_ automaton and we will include two instances of the template in our system.
+
+Here is what the final template automaton should look like. For step-by-step instructions on how to create this automaton, you may watch the corresponding tutorial recording.
+
+TODO
+
+Additional details concerning locations:
+* As you can see, the automaton contains 4 locations. Note that the RED LIGHT setting of the traffic light corresponds to two locations in the automaton (_Red_idle_, _Red_requested). This is because in the above code snippets, there are two different actions that need to be performed subsequently before moving to the GREEN LIGHT setting.
+* The other two locations (_Green_ and _Yellow_) are seperated by a transition that does not have a label. This is because there is no line of code to be executed between these two locations.
+
+Additional details concerning transitions:
+* The transition between locations *Red_idle* and *Red_requested* corresponds to line 4 in the code snippets. It is decorated with an __Update__ operation `request_self:=1`.
+* The transition between locations *Red_requested* and *Green* corresponds to line 5 in the code snippets. It is decorated with an __Guard__ condition `request_other==0`.
+* The transition between locations *Yellow* and *Red_idle* corresponds to line 8 in the code snippets. It is decorated with an __Update__ operation `request_self:=0`.
+
+**About transition label types:** In 
+
+
+Update, Guard
+
+### Setting up the system
+
+
+
 

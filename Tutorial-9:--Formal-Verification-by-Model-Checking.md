@@ -145,6 +145,24 @@ system TL1, TL2;
 int[0,1] request_1, request_2;
 ```
 
+### Simulating your automatons
+
+Once you have completed your automaton and your system setup, you should move to the __Simulator__ tab. If you have done everything correctly, you should  see two instances of your `TrafficLight` automaton template:
+
+TODO
+
+Notice the name of each instance indicated at the top left of the model. this will be important for the queries in the following step.
+
+At this stage, I propose you start playing around with the simulation environment and observing the various traces and enabled transitions. You will soon find out that this transition system is susceptible to deadlock. This is expected, because our system is not designed well. Figuring out how to improve the system design will be left as an exercise to the reader.
+
+### Check if a certain property holds for our automaton
+
+Our initial objective when designing our system that would not encounter any dangerous situations. Let's check if this is true for our automatons.
+
+A dangerous situation in our case study is a sitation where both traffic lights are green. Therefore we need to make sure that `the system never encounters a state where both traffic lights are green`.
+
+The above property is formalized as follows: `A[] not (TL1.Green and TL2.Green)`. In the _Verifier__ tab, we can check if this property holds for our automatons. As expected, _this property does hold_.
+
 
 
 

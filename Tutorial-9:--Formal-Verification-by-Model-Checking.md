@@ -70,7 +70,7 @@ We will now discuss a more complex case study which corresponds to a traffic lig
 
 **DISCLAIMER**: The example that I am propsiung below does not adequately represent real Traffic Lights. Additionally, it has some issues that will be addressed later on. This is done on purpose in order to not give too many hints related to the assignment.
 
-### Creating an automaton
+### Problem Description
 
 We are going to create automatons for traffic lights at an intersection according to the below code snippets.
 
@@ -104,6 +104,8 @@ In order to prevent the dangerous case mentioned above, we have set up the code 
 
 __NOTE:__ As you may notice, both code snippets are symmetric. Therefore, instead of creating two separate automatons, we will create a single _template_ automaton and we will include two instances of the template in our system.
 
+### Creating an automaton
+
 Here is what the final template automaton should look like. For step-by-step instructions on how to create this automaton, you may watch the corresponding tutorial recording.
 
 TODO
@@ -117,12 +119,32 @@ Additional details concerning transitions:
 * The transition between locations *Red_requested* and *Green* corresponds to line 5 in the code snippets. It is decorated with an __Guard__ condition `request_other==0`.
 * The transition between locations *Yellow* and *Red_idle* corresponds to line 8 in the code snippets. It is decorated with an __Update__ operation `request_self:=0`.
 
-**About transition label types:** In 
+**About transition label types:** In our example, we only use __Update__ operations and __Guard__ conditions.
+* __Update__ operations are variable assignments that happen when a transition is traversed.
+* __Guard__ conditions are conditions that must be met before a transition can be traversed.
 
-
-Update, Guard
+**About variable naming:** As you noticed, we have used the *request_self* and *request_other* variable names to address the *request_1* and *request_2* variables in the snippets. In fact, these variables will be passed as parameters to the automaton template when we will be instantiating it. Specifically, for the __Traffic Light 1__, the *request_self* and *request_other* variables will refer to the *request_1* and *request_2* variables respectively, while for the __Traffic Light 2__, they will refer to *request_2* and *request_1* variables respectively.
 
 ### Setting up the system
+
+1. Once the automaton is created, we must rename it and add the parameters. As mentioned, our automaton template has 2 parameters, and both are integers between 0 and 1 inclusively. Parameters may have other types as well.
+    * _Name:_ `TrafficLight`.
+    * _Parameters:_ `int[0,1] &request_self, int[0,1] &request_other`. 
+2. Now, let's define our system. We need to include two instances of the automaton template with the correct parameter values. Modify the `System declarations` file to contain the following lines:
+```
+// Place template instantiations here.
+TL1 = TrafficLight(request_1, request_2);
+TL2 = TrafficLight(request_2, request_1);
+// List one or more processes to be composed into a system.
+system TL1, TL2;
+```
+
+3. Finally, in order to use the *request_1* and *request_2*, we must declare them as global variables. Therefore, the `Declarations` file should contain the following code snippet:
+```
+// Place global declarations here.
+int[0,1] request_1, request_2;
+```
+
 
 
 

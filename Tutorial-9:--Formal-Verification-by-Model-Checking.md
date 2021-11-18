@@ -1,5 +1,3 @@
-WIP
-
 # Getting Started with UPPAAL
 
 ### Download UPPAAL
@@ -13,7 +11,7 @@ You may find extensive documentation for UPPAAL [here](https://docs.uppaal.org/)
 ### Simple Example
 
 As a first step in our tutorial, we will go through a very simple UPPAAL example to better understand the things that UPPAAL is capable of doing.
-I have included some pictures in this wiki entry, however, if you would like further visual details, as well as some additional content and explanations, you may watch the related tutorial session recording (November 16th).
+I have included some pictures in this wiki entry, however, if you would like further visual details, as well as some additional content and explanations, you may watch the related tutorial session recording (November 17th).
 
 #### Creating the automaton
 

@@ -38,7 +38,7 @@ Create a new maven project with the following details:
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/maven_project.png" height="300">
 </kbd>
 
-* Update the dependencies and properties of your POM file from [here](https://github.com/cucumber/cucumber-java-skeleton/blob/main/pom.xml).
+* Update the dependencies and properties of your POM file from [here](https://github.com/cucumber/cucumber-eclipse/blob/main/pom.xml).
 
 # 3. BDD (Behaviour-Driven Development)
 BDD is a way for software teams to work that closes the gap between business people and technical people by:
